@@ -1,7 +1,7 @@
 <h1 align="center">🔐 Praharsh Kumar</h1>
 
 <h3 align="center">
-SOC Analyst L1 | Security Operations · Threat Detection · Incident Response
+Entry-Level SOC Analyst | Security Operations · Threat Detection · Incident Response
 </h3>
 .
 <p align="center">
@@ -24,19 +24,11 @@ SOC Analyst L1 | Security Operations · Threat Detection · Incident Response
 
 ## 🧠 About Me
 
-I am a **SC-200 certified SOC Analyst L1** with **1+ year of production 
-experience** monitoring 1200+ live security events across **Splunk and 
-Microsoft Sentinel** — triaging alerts, escalating incidents to L2/OC 
-teams, and maintaining 100% SLA compliance across 24x7 shifts.
+I am a **B.Tech Computer Science graduate (2024)** building my career in **Security Operations and Cybersecurity**. My current focus is developing practical SOC Analyst L1 skills: understanding alerts, checking log evidence, identifying suspicious patterns, documenting findings, and knowing when to escalate an incident.
 
-Beyond production, I built a **5-VM multi-SIEM lab** simulating **50+ 
-real-world attack scenarios** across Splunk, Sentinel, Wazuh, and ELK — 
-measuring **86–94% individual vs 98% combined** MITRE ATT&CK detection 
-coverage to understand detection gaps from both offensive and defensive 
-perspectives.
+I have worked with tools and technologies such as **Splunk, Microsoft Sentinel, Wazuh, ELK, Windows Event Logs, Sysmon, Zeek, Wireshark, and Python** through hands-on learning, labs, and projects. I am especially interested in how different security signals fit together — for example, connecting DNS activity with endpoint and authentication logs instead of judging an alert from one IP address alone.
 
-I am **TryHackMe Top 2% globally** (5M+ users) and actively applying 
-behavioral detection thinking — not just tool operation.
+I also completed an **Intern Security Analyst internship with Cybervie (The Ionots Technologies Pvt. Ltd.)**. The repositories below show my practical learning and project work. Most demonstrations use lab or sample data; results should be understood in the context of each project, not as production-wide performance claims.
 
 ---
 
@@ -53,27 +45,17 @@ behavioral detection thinking — not just tool operation.
 
 ---
 
-## 🏭 Production Experience
+## 🧪 Practical Experience
 
-### Ionots Technologies — SOC Analyst L1 *(Aug 2025 – Feb 2026)*
+### Cybervie — Intern Security Analyst *(Aug 2025 – Jan 2026)*
 
-- 📊 Monitored **1200+ live events** across Splunk & Sentinel dashboards —  
-  day-wise and hour-wise behavioral analysis (early morning spikes, late-night drops)
-- 🚨 Escalated **15 high-severity incidents** to L2/OC with MITRE ATT&CK mapped  
-  evidence, IOC documentation, and full attack timelines — **zero missed escalations**
-- 🎯 Developed **20+ behavior-based detection use cases** — reduced false  
-  positives by **60%** through threshold tuning
-- 🤖 Built **Python log-parsing pipeline** for IOC extraction and alert enrichment  
-  — reduced investigation time by **30%**
-- 🛡️ Deployed **Wazuh EDR + Zeek NDR** with custom detection rules across  
-  Windows and Linux environments
-- ✅ Maintained **100% SLA compliance** across all shifts
-
----
+- Completed an entry-level security analyst internship.
+- Continued building practical knowledge through SOC labs, log analysis, threat detection exercises, and incident documentation.
+- The project repositories below provide examples of my hands-on practice with SIEM searches, security telemetry, and investigation workflows.
 
 ## 🔬 Key Projects
 
-### 🧪 [Multi-SIEM SOC Lab — Detection Gap Research](https://github.com/praharshkumar23)
+### 🧪 [Multi-SIEM SOC Lab — Detection Gap Research](https://github.com/praharshkumar23/Multi-SIEM-SOC-Lab-5-VM-Environment-)
 > Splunk · Sentinel · Wazuh · ELK · 5 VMs · Jira · Python
 
 - Built **5-VM lab** simulating **50+ attack scenarios**
@@ -83,7 +65,7 @@ behavioral detection thinking — not just tool operation.
 
 ---
 
-### 🔗 [SOC Log Correlation Lab — Attacks Invisible to Single Logs](https://github.com/praharshkumar23)
+### 🔗 [SOC Log Correlation Lab — Attacks Invisible to Single Logs](https://github.com/praharshkumar23/SOC-Multi-Source-Log-Correlation-Lab)
 > SSH · DNS · Windows Event Logs · Wireshark PCAP · 4 VMs
 
 - Correlated **SSH, DNS, and Windows Event Logs** across 4 VMs
@@ -93,7 +75,7 @@ behavioral detection thinking — not just tool operation.
 
 ---
 
-### 🦠 [Malware Analysis & Mitigation Lab](https://github.com/praharshkumar23)
+### 🦠 [Malware Analysis & Mitigation Lab](https://github.com/praharshkumar23/Malware-analysis-sample)
 > Behavioral Analysis · MITRE ATT&CK · Detection Engineering
 
 - Analyzed **10+ modern malware families** from Blue Team perspective
@@ -103,7 +85,7 @@ behavioral detection thinking — not just tool operation.
 
 ---
 
-### 🌐 [Splunk Threat Detection Lab — DNS & SSH Attack Defense](https://github.com/praharshkumar23)
+### 🌐 [Splunk Threat Detection Lab — DNS & SSH Attack Defense](https://github.com/praharshkumar23/SOC-DNS-Threat-Detection-Splunk)
 > Splunk SPL · Zeek · Network Analysis
 
 - Detected **C2 beaconing (60s intervals)** and **credential stuffing** patterns
@@ -191,3 +173,31 @@ behavioral detection thinking — not just tool operation.
 <p align="center">
   🔵 Detecting. Investigating. Escalating. Defending.
 </p>
+
+---
+
+## 📘 Beginner-Friendly Security Terms
+
+| Term | Plain-English meaning |
+|---|---|
+| **SOC (Security Operations Center)** | A team that monitors systems, investigates alerts, and helps respond to security incidents. |
+| **SIEM** | A platform that collects and searches logs from different systems so analysts can investigate activity in one place. |
+| **Alert triage** | The first review of an alert: check what happened, how serious it may be, whether it is real, and what to do next. |
+| **Log / event** | A recorded activity, such as a login, DNS request, process start, or firewall decision. |
+| **IOC (Indicator of Compromise)** | A clue that may be linked to malicious activity, such as a suspicious IP, domain, file hash, or URL. An IOC needs context and validation. |
+| **TTP** | Tactics, Techniques, and Procedures — the goals, methods, and practical steps an attacker may use. |
+| **MITRE ATT&CK** | A knowledge base that organizes common attacker tactics and techniques. Analysts use it to describe observed behaviour consistently. |
+| **SPL / KQL** | Search languages used in Splunk and Microsoft Sentinel to filter, summarize, and investigate log data. |
+| **Sysmon** | A Windows tool that records detailed system activity, such as process creation and network connections, for security monitoring. |
+| **EDR / NDR** | Endpoint Detection and Response monitors activity on devices; Network Detection and Response looks for suspicious behaviour in network traffic. |
+| **DFIR** | Digital Forensics and Incident Response — collecting evidence, understanding what happened, and supporting the response. |
+| **Threat hunting** | Proactively searching logs and other security data for suspicious behaviour that may not have generated an alert. |
+| **False positive** | An alert that looks suspicious but is found to be legitimate after investigation. |
+| **Lateral movement** | An attacker moving from one compromised device or account to another inside an environment. |
+| **C2 (Command and Control)** | Communication between malware or a compromised system and the attacker's infrastructure. |
+| **SLA** | Service Level Agreement — a target for how quickly a team should respond to or resolve a request or alert. |
+
+### How to read my project results
+
+Project metrics and findings are tied to the specific dataset, simulation, or lab configuration used in that repository. They are useful for demonstrating the investigation method, but they should not be treated as universal detection rates or proof of production deployment. Always review the evidence, query logic, and limitations before drawing a conclusion.
+
