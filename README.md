@@ -58,40 +58,40 @@ I also completed an **Intern Security Analyst internship with Cybervie (The Iono
 ### 🧪 [Multi-SIEM SOC Lab — Detection Gap Research](https://github.com/praharshkumar23/Multi-SIEM-SOC-Lab-5-VM-Environment-)
 > Splunk · Sentinel · Wazuh · ELK · 5 VMs · Jira · Python
 
-- Built **5-VM lab** simulating **50+ attack scenarios**
-- Measured **86–94% individual** vs **98% combined** MITRE ATT&CK detection coverage
-- Identified detection gaps from both **offensive and defensive** perspectives
-- Integrated **Jira + Python pipeline** for automated L2 escalation ticket creation
+- Built a **5-VM lab** to compare Splunk, Microsoft Sentinel, Wazuh, and ELK using the **30+ simulated scenarios** documented in the project.
+- Compared platform alerts and documented detection gaps; the repository reports an **18% increase in findings** when using multi-SIEM correlation in its test setup.
+- Practised comparing **signature-based** and **behaviour-based** detections across the configured platforms.
+- Documented a Splunk-to-Jira workflow for creating incident tickets from selected alerts.
 
 ---
 
 ### 🔗 [SOC Log Correlation Lab — Attacks Invisible to Single Logs](https://github.com/praharshkumar23/SOC-Multi-Source-Log-Correlation-Lab)
 > SSH · DNS · Windows Event Logs · Wireshark PCAP · 4 VMs
 
-- Correlated **SSH, DNS, and Windows Event Logs** across 4 VMs
-- Detected **lateral movement** and **DNS tunneling** invisible in single-source analysis
-- Demonstrated how threat actors move stealthily through enterprise environments
-- Published reusable **investigation playbooks** with attack timelines on GitHub
+- Correlated **Apache access, SSH authentication, firewall, and Java application logs**.
+- Reconstructed an example attack timeline by matching IP addresses and timestamps across log sources.
+- Practised separating suspicious activity from unrelated application errors to reduce false positives.
+- Extracted example IOCs and mapped relevant activity to **MITRE ATT&CK**.
 
 ---
 
 ### 🦠 [Malware Analysis & Mitigation Lab](https://github.com/praharshkumar23/Malware-analysis-sample)
 > Behavioral Analysis · MITRE ATT&CK · Detection Engineering
 
-- Analyzed **10+ modern malware families** from Blue Team perspective
-- Studied **execution lifecycle, persistence (T1547), and evasion techniques**
-- Developed **detection rules + mitigation strategies** for SOC L1/L2 and DFIR
-- Extracted IOCs (file hashes, registry keys, network indicators) — published on GitHub
+- Documented malware families and common techniques from a **Blue Team / defender perspective**.
+- Studied execution, persistence, and evasion concepts, including Windows startup and registry-related artefacts.
+- Recorded defensive detection opportunities and mitigation ideas for SOC and DFIR learning.
+- Explained how IOCs such as file hashes, registry paths, and network indicators can support an investigation.
 
 ---
 
 ### 🌐 [Splunk Threat Detection Lab — DNS & SSH Attack Defense](https://github.com/praharshkumar23/SOC-DNS-Threat-Detection-Splunk)
 > Splunk SPL · Zeek · Network Analysis
 
-- Detected **C2 beaconing (60s intervals)** and **credential stuffing** patterns
-- Mapped TTPs to **MITRE ATT&CK (T1071, T1110)**
-- Built interactive dashboards with **risk scoring, heatmaps, and drilldowns**
-- Published detection playbooks on GitHub
+- Analysed **Zeek-style DNS logs** in Splunk to review frequently queried domains, active client IPs, and DNS query types.
+- Used SPL searches to summarize DNS activity and identify patterns that may deserve further investigation.
+- Practised SSH authentication analysis separately, including repeated failed logins and brute-force indicators.
+- Documented the investigation steps and the limits of treating a single DNS or login signal as proof of compromise.
 
 ---
 
@@ -196,6 +196,33 @@ I also completed an **Intern Security Analyst internship with Cybervie (The Iono
 | **Lateral movement** | An attacker moving from one compromised device or account to another inside an environment. |
 | **C2 (Command and Control)** | Communication between malware or a compromised system and the attacker's infrastructure. |
 | **SLA** | Service Level Agreement — a target for how quickly a team should respond to or resolve a request or alert. |
+
+
+
+Additional terms used in the profile:
+
+| Term | Plain-English meaning |
+|---|---|
+| **DNS** | Domain Name System — translates a domain name into information such as an IP address so devices can find services. |
+| **HTTP / HTTPS** | Protocols used for web communication; HTTPS adds encryption and server authentication through TLS. |
+| **TCP/IP** | The core networking protocol suite used to move data between devices across networks. |
+| **PCAP** | Packet capture — a file containing recorded network packets that can be inspected during network analysis. |
+| **Wireshark** | A tool for capturing and examining network packets. |
+| **Zeek** | A network monitoring tool that produces structured records about network activity. |
+| **IDS / IPS** | An Intrusion Detection System identifies suspicious traffic; an Intrusion Prevention System can also take actions to block it. |
+| **Wazuh** | An open-source platform for endpoint security monitoring, log analysis, and detection. |
+| **ELK** | Elasticsearch, Logstash, and Kibana — tools used to collect, search, and visualize data. |
+| **QRadar** | IBM's SIEM platform, used to collect and analyze security events. |
+| **KQL** | Kusto Query Language, used to query data in Microsoft Sentinel and other Microsoft data services. |
+| **Active Directory (AD)** | Microsoft's directory service for managing users, computers, and access in many Windows environments. |
+| **Microsoft Entra ID** | Microsoft's cloud identity and access management service, formerly known as Azure Active Directory (Azure AD). |
+| **Zero Trust** | A security approach that continuously verifies access rather than automatically trusting a user or device because it is inside a network. |
+| **EDR** | Endpoint Detection and Response — technology that monitors endpoints such as laptops and servers for suspicious activity and supports investigation/response. |
+| **NDR** | Network Detection and Response — technology that analyzes network activity to identify suspicious behaviour and support investigations. |
+| **Credential stuffing** | Trying username/password pairs stolen from one service against other services, based on the possibility that passwords were reused. |
+| **Password spraying** | Trying a small number of common passwords against many accounts to avoid repeated lockouts on one account. |
+| **Penetration testing** | An authorized security assessment that safely tests systems for weaknesses. |
+| **ISO/IEC 27001** | An international standard for establishing and continually improving an Information Security Management System (ISMS). |
 
 ### How to read my project results
 
